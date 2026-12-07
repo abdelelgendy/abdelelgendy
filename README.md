@@ -55,7 +55,7 @@ A Discord bot that answers a community's questions using its mentor's past answe
 ### Trading Co-Pilot
 **Python** · *Private; demos on my portfolio*
 
-An assistant for a futures trader. It watches the market every 15 minutes, flags trade setups, sizes each position from current volatility, enforces daily loss limits with a circuit breaker, and sends alerts to a dashboard and Telegram. It never places orders: the trader decides. Covered by 577 automated tests.
+An assistant for a futures trader. It watches the market every 15 minutes, flags trade setups, sizes each position from current volatility, enforces daily loss limits with a circuit breaker, and sends alerts to a dashboard and Telegram. It never places orders: the trader decides. In active development for a trader friend, covered by 1,295 automated tests.
 
 `Python` `FastAPI` `SQLite` `Next.js` `pytest`
 
